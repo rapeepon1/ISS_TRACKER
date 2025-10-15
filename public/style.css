@@ -1,0 +1,22 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #222;
+  color: #eee;
+  margin: 0;
+  padding: 20px;
+  text-align: center;
+}
+
+.container {
+  max-width: 600px;
+  margin: auto;
+}
+
+.info p {
+  margin: 5px 0;
+  font-size: 1.1em;
+}
+
+#map {
+  border: 2px solid #555;
+}
